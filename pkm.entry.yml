@@ -1,0 +1,12 @@
+# 知识资产声明 —— lab 仓（S4 收尾：最小声明，README 即唯一资产）
+schema: pkm/entry/v0
+repo: lab
+role: 本仓库是一个**移植正确性研究实验场**：同一套国际象棋规则引擎 + negamax/quiescence 搜索，用 1
+owner: SIWPAN
+assets:
+  - path: README.md
+    kind: record
+    freshness: never
+    expires: never
+knowledge:
+  toolkit: none
